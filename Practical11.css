@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+.external-para {
+    color: darkgreen;
+    background-color: #e8f5e9;
+    padding: 12px;
+    border-left: 4px solid green;
+    font-size: 16px;
+    line-height: 1.5;
+}

@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+.header {
+    background-color: #003366;
+    color: white;
+    padding: 35px 20px;
+}
+.tag {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: green;
+    padding: 6px 12px;
+    font-size: 14px;
+}

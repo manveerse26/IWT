@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+h2::before {
+    content: "# ";
+    color: blue;
+}
+.badge-new::after {
+    content: " (NEW)";
+    color: red;
+    font-size: 12px;
+    font-weight: bold;
+}
+li {
+    padding: 6px;
+}
+li:nth-child(even) {
+    background-color: #eeeeee;
+}
+button {
+    padding: 8px 14px;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #003366;
+    color: white;
+}
