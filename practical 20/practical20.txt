@@ -1,0 +1,13 @@
+Practical 20 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Identify and correct HTML5 and CSS3 layout, link, and syntax errors in a college website using Browser Developer Tools and validate the corrected code.
+
+About This Practical:
+This practical demonstrates fixing broken HTML5 tags, CSS syntax errors, and anchor links in a college webpage using Browser Developer Tools and W3C validation.
+
+Files Included:
+- Practical20.css
+- Practical20.html
+- practical20.txt

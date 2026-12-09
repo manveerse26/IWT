@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="Practical9.css">
+    <script src="Practical9.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="#info">Dashboard</a>
+        <a href="#help">Help Desk</a>
+    </nav>
+    <div class="box">
+        <div class="notice">Notice: Practical file evaluation starts next Monday.</div>
+        <section id="info">
+            <h2>Student Dashboard</h2>
+            <p>Branch: B.E. CSE | Semester: 1st | Attendance: 89%</p>
+        </section>
+        <section id="help">
+            <h3>Ask a Query</h3>
+            <form id="queryForm">
+                <label>Subject:</label>
+                <input type="text" required placeholder="Enter query topic">
+                <label>Message:</label>
+                <textarea rows="3" required placeholder="Write your question here"></textarea>
+                <button type="submit" class="btn">Submit Query</button>
+            </form>
+            <p id="feedback" class="ok-msg">Your query has been submitted!</p>
+        </section>
+    </div>
+</body>
+</html>

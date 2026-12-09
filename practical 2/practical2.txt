@@ -1,0 +1,12 @@
+Practical 2 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+About This Practical:
+This practical creates a basic personal profile webpage using standard HTML5 document tags. It demonstrates headings, paragraphs, inline text formatting (bold, italic, underline, emphasis, mark), HTML comments, and clickable GitHub and email hyperlinks.
+
+Files Included:
+- Practical2.html
+- practical2.txt

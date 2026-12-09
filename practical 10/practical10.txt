@@ -1,0 +1,14 @@
+Practical 10 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and accessibility features.
+
+About This Practical:
+This practical improves a student portal webpage for accessibility by adding a skip-to-content link, ARIA navigation labels, descriptive image alt text, properly linked form labels, helper text via aria-describedby, and keyboard focus outlines.
+
+Files Included:
+- Practical10.css
+- Practical10.html
+- coding.png
+- practical10.txt

@@ -1,0 +1,14 @@
+Practical 9 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages applying basic UI/UX principles.
+
+About This Practical:
+This practical designs a student dashboard and help-desk portal using a navigation bar, notice alert banner, structured sections, and a query form with a JavaScript confirmation message.
+
+Files Included:
+- Practical9.css
+- Practical9.html
+- Practical9.js
+- practical9.txt

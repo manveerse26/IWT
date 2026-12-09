@@ -1,0 +1,15 @@
+Practical 21 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Test a responsive college event webpage across different browsers and screen sizes, identify compatibility issues, and optimize images, CSS, and media resources for better loading performance.
+
+About This Practical:
+This practical demonstrates responsive gallery testing across screen sizes and media optimization using explicit image width/height attributes, lazy loading (loading='lazy'), and clean external CSS.
+
+Files Included:
+- Practical21.css
+- Practical21.html
+- coding.png
+- robotics.png
+- practical21.txt

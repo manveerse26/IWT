@@ -1,0 +1,12 @@
+Practical 7 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+About This Practical:
+This practical upgrades the student registration form with built-in HTML5 client-side validation attributes including required, minlength, maxlength, pattern (regex for name and 10-digit roll number), email, min, and max.
+
+Files Included:
+- Practical7.html
+- practical7.txt

@@ -1,0 +1,13 @@
+Practical 14 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+About This Practical:
+This practical builds a responsive hostel canteen menu layout using CSS Flexbox properties (display: flex, flex-direction, flex-wrap, justify-content, gap, and flex item sizing).
+
+Files Included:
+- Practical14.css
+- Practical14.html
+- practical14.txt

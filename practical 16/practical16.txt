@@ -1,0 +1,13 @@
+Practical 16 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Develop a webpage with pseudo-classes and pseudo-elements. Use ::before and ::after to insert decorative or functional content without modifying HTML.
+
+About This Practical:
+This practical demonstrates CSS pseudo-classes (:nth-child(even), :hover) and pseudo-elements (::before and ::after) to insert decorative markers and badges without changing the HTML markup.
+
+Files Included:
+- Practical16.css
+- Practical16.html
+- practical16.txt

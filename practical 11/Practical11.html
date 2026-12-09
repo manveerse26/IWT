@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inline, Internal &amp; External CSS</title>
+    <link rel="stylesheet" href="Practical11.css">
+    <style>
+        /* Internal CSS */
+        .internal-box {
+            background-color: #e3f2fd;
+            border-left: 4px solid #1565c0;
+            padding: 12px;
+            margin: 14px 0;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Inline CSS -->
+    <h1 style="color: darkblue; text-align: center;">Three Ways to Apply CSS</h1>
+
+    <div class="internal-box">
+        This div is styled using <strong>Internal CSS</strong> (written inside the &lt;style&gt; tag).
+    </div>
+
+    <p class="external-para">
+        This paragraph is styled using <strong>External CSS</strong> from <code>Practical11.css</code>.
+    </p>
+</body>
+</html>

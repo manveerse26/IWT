@@ -1,0 +1,12 @@
+Practical 19 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+About This Practical:
+This practical creates a student portal interface using Bootstrap 5 components including a dark responsive navbar, grid columns, cards, form inputs, and styled buttons.
+
+Files Included:
+- Practical19.html
+- practical19.txt

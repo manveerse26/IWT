@@ -1,0 +1,12 @@
+Practical 6 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Create an HTML5 form for an online student registration portal using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+About This Practical:
+This practical builds an online student registration portal form using HTML5 form controls: text inputs, password input, radio buttons, checkboxes, a dropdown select menu, a multi-line textarea, and submit/reset buttons.
+
+Files Included:
+- Practical6.html
+- practical6.txt

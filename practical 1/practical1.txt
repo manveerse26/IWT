@@ -1,0 +1,13 @@
+Practical 1 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+About This Practical:
+This practical explains how client-server communication works on the web using HTTP requests and responses. It shows a simple visual diagram of the request-response cycle and a summary table of fields observed in Browser Developer Tools (Network tab), such as Request URL, Method (GET), Status Code (200 OK), and Content-Type.
+
+Files Included:
+- Practical1.css
+- Practical1.html
+- practical1.txt

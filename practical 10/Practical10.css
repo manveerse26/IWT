@@ -1,0 +1,18 @@
+body {
+    font-family: Verdana, sans-serif;
+    line-height: 1.5;
+    padding: 18px;
+}
+.skip {
+    position: absolute;
+    left: -999px;
+}
+.skip:focus {
+    position: static;
+    background: black;
+    color: white;
+    padding: 6px;
+}
+input:focus, button:focus, a:focus {
+    outline: 2px solid blue;
+}

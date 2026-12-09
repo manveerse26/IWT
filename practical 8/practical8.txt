@@ -1,0 +1,13 @@
+Practical 8 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+About This Practical:
+This practical prepares a college course webpage with proper <head> metadata (charset, viewport, description, keywords, author), a custom page favicon, descriptive title, and semantic HTML5 tags for basic SEO.
+
+Files Included:
+- Practical8.html
+- favicon.png
+- practical8.txt

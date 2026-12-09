@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+}
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.item {
+    flex: 1 1 200px;
+    max-width: 230px;
+    border: 1px solid #bbb;
+    background-color: #fafafa;
+    padding: 14px;
+    text-align: center;
+}
+.rate {
+    font-weight: bold;
+    color: darkred;
+    margin-top: 8px;
+}

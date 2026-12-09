@@ -1,0 +1,13 @@
+Practical 15 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Create a responsive news portal webpage that works across mobile phones, tablets, and desktops using viewport units, relative units, breakpoints, and media queries.
+
+About This Practical:
+This practical creates a responsive campus news portal that adapts from a single-column mobile stack to a multi-column desktop row using viewport units (vh, vw), relative units (rem), and a @media query breakpoint.
+
+Files Included:
+- Practical15.css
+- Practical15.html
+- practical15.txt

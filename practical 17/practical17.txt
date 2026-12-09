@@ -1,0 +1,13 @@
+Practical 17 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+About This Practical:
+This practical demonstrates CSS animations and interactivity using @keyframes (pulsing live notice badge), CSS transitions, and transform: scale() on card hover.
+
+Files Included:
+- Practical17.css
+- Practical17.html
+- practical17.txt

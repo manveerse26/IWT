@@ -1,0 +1,13 @@
+Practical 13 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+About This Practical:
+This practical creates a product card layout demonstrating the CSS Box Model—width, padding, borders, margins, background colors, and box-sizing: border-box.
+
+Files Included:
+- Practical13.css
+- Practical13.html
+- practical13.txt

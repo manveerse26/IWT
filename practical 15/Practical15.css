@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+header {
+    background-color: #003366;
+    color: white;
+    padding: 2.5vh 4vw;
+    text-align: center;
+}
+.news-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+article {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    background-color: #f9f9f9;
+}
+@media (min-width: 650px) {
+    .news-wrap {
+        flex-direction: row;
+    }
+    article {
+        flex: 1;
+    }
+}

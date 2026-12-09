@@ -1,0 +1,12 @@
+Practical 3 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+About This Practical:
+This practical builds a CSE department webpage using semantic HTML5 layout tags (<header>, <nav>, <section>, <article>, <aside>, and <footer>) so each part of the page has a clear structural meaning.
+
+Files Included:
+- Practical3.html
+- practical3.txt

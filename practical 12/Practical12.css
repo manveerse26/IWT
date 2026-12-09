@@ -1,0 +1,33 @@
+/* Inheritance */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Element selector */
+p {
+    color: navy;
+}
+
+/* Class selector */
+.highlight {
+    color: green;
+}
+
+/* ID selector (highest specificity) */
+#top-priority {
+    color: red;
+    font-weight: bold;
+}
+
+/* Attribute selector */
+a[target="_blank"] {
+    color: darkorange;
+    font-weight: bold;
+}
+
+/* Combined child selector */
+.card > h2 {
+    border-bottom: 2px solid navy;
+    padding-bottom: 5px;
+}

@@ -1,0 +1,13 @@
+Practical 11 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+About This Practical:
+This practical demonstrates the three ways to apply CSS to an HTML page: inline CSS (style attribute), internal CSS (<style> block in <head>), and external CSS (linked Practical11.css file) using colors, units, and text styling.
+
+Files Included:
+- Practical11.css
+- Practical11.html
+- practical11.txt

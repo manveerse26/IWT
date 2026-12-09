@@ -1,0 +1,13 @@
+Practical 23 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior.
+
+About This Practical:
+This practical demonstrates maintaining a deployed static website by updating page content, checking links for 404 errors, and verifying HTML/CSS validity and responsiveness.
+
+Files Included:
+- Practical23.css
+- Practical23.html
+- practical23.txt

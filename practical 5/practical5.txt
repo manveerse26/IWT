@@ -1,0 +1,15 @@
+Practical 5 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+About This Practical:
+This practical creates a college TechFest event page that embeds an event poster image (<figure> and <img> with <figcaption>), playable background theme audio (<audio controls>), and a promo video player (<video controls> with poster).
+
+Files Included:
+- Practical5.html
+- banner.png
+- theme.wav
+- video_cover.png
+- practical5.txt

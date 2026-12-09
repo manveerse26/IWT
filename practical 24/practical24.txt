@@ -1,0 +1,14 @@
+Practical 24 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+About This Practical:
+This practical is a complete responsive student portfolio mini-project integrating HTML5 semantic elements, external CSS, Bootstrap 5 grid/cards/navbar, and interactive JavaScript.
+
+Files Included:
+- Practical24.css
+- Practical24.html
+- Practical24.js
+- practical24.txt

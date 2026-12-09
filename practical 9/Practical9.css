@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #efefef;
+}
+nav {
+    background-color: #003366;
+    padding: 12px 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+    font-weight: bold;
+}
+.box {
+    max-width: 650px;
+    margin: 22px auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+.notice {
+    background-color: #e6f4ea;
+    color: #137333;
+    padding: 10px;
+    border-left: 4px solid #137333;
+    margin-bottom: 15px;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 12px;
+    box-sizing: border-box;
+}
+.btn {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+.ok-msg {
+    display: none;
+    color: green;
+    font-weight: bold;
+}

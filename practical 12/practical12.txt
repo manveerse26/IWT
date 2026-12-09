@@ -1,0 +1,13 @@
+Practical 12 - Introduction to Web Technologies (26CSE0106)
+============================================================
+
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+About This Practical:
+This practical demonstrates CSS selector types and specificity rules—inheritance on body, element selector (p), class selector (.highlight), ID selector (#top-priority), attribute selector (a[target]), and child combinator (.card > h2).
+
+Files Included:
+- Practical12.css
+- Practical12.html
+- practical12.txt
